@@ -1,0 +1,1 @@
+require("./docker-testapp/server.js");
